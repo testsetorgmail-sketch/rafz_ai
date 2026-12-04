@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090d18">
+  <title>Rafz AI — Your AI Space</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <div class="app-shell">
+    <aside class="sidebar glass">
+      <div class="brand"><div class="brand-mark">R</div><div><b>Rafz AI</b><small>YOUR AI SPACE</small></div></div>
+      <button class="new-chat" id="newChat"><span>＋</span> Chat baru</button>
+      <div class="side-label">MENU</div>
+      <div class="side-item active"><span>✦</span> Assistant</div>
+      <div class="side-item"><span>◷</span> Riwayat chat</div>
+      <div class="sidebar-bottom">
+        <div class="mini-status"><i></i><span id="connectionText">Siap digunakan</span></div>
+        <button class="settings-shortcut" id="openSettings"><span>⚙</span> Pengaturan API</button>
+        <div class="profile"><div class="avatar">R</div><div><b>Rafz User</b><small>Personal workspace</small></div><span class="dots">•••</span></div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div class="mobile-brand"><div class="brand-mark">R</div><b>Rafz AI</b></div>
+        <div class="model-pill"><span class="sparkle">✦</span><span id="modelLabel">GPT-4o mini</span><i></i></div>
+        <button class="icon-btn" id="topSettings" aria-label="Pengaturan">⚙</button>
+      </header>
+
+      <section class="chat-area" id="chatArea">
+        <div class="welcome" id="welcome">
+          <div class="hero-orb"><div class="orb-core">✦</div><span class="orb-ring ring-a"></span><span class="orb-ring ring-b"></span></div>
+          <div class="eyebrow"><span></span> MEET YOUR AI ASSISTANT</div>
+          <h1>Ide hebat dimulai<br>dari <em>satu percakapan.</em></h1>
+          <p>Halo! Aku Rafz AI. Tanyakan apa saja, eksplorasi ide, atau mulai sesuatu yang baru.</p>
+          <div class="suggestions">
+            <button class="suggestion" data-prompt="Bantu saya membuat rencana belajar yang efektif."><span>◈</span><b>Buat rencana belajar</b><small>Atur target dan jadwal</small><i>↗</i></button>
+            <button class="suggestion" data-prompt="Berikan 5 ide project website yang menarik untuk pemula."><span>⌘</span><b>Ide project kreatif</b><small>Mulai proyek baru</small><i>↗</i></button>
+            <button class="suggestion" data-prompt="Jelaskan teknologi AI dengan bahasa sederhana dan contoh."><span>✧</span><b>Pelajari teknologi AI</b><small>Jelaskan dengan sederhana</small><i>↗</i></button>
+          </div>
+        </div>
+        <div class="messages" id="messages"></div>
+      </section>
+
+      <div class="composer-wrap">
+        <form class="composer glass" id="chatForm">
+          <textarea id="prompt" rows="1" placeholder="Kirim pesan ke Rafz AI..." autocomplete="off"></textarea>
+          <div class="composer-footer"><span class="hint">Rafz AI dapat membuat kesalahan. Periksa informasi penting.</span><button class="send-btn" id="sendBtn" type="submit" aria-label="Kirim">↑</button></div>
+        </form>
+        <div class="powered">POWERED BY YOUR API KEY <span>•</span> RAFZ AI</div>
+      </div>
+    </main>
+  </div>
+
+  <div class="modal-backdrop" id="settingsModal">
+    <section class="settings-panel glass">
+      <button class="close-btn" id="closeSettings">×</button>
+      <div class="settings-icon">⚙</div>
+      <div class="eyebrow">PERSONALIZE YOUR EXPERIENCE</div>
+      <h2>Pengaturan API</h2>
+      <p class="settings-desc">Hubungkan provider AI pilihanmu. Pengaturan ini berlaku selama tab browser terbuka.</p>
+      <div class="secure-note"><span>◇</span><div><b>API Key tersimpan aman</b><small>API Key dipasang sebagai Cloudflare Worker Secret. Pengunjung website tidak dapat melihat key di HTML atau JavaScript.</small></div></div>
+      <button class="save-btn" id="saveSettings">Selesai <span>→</span></button>
+      <div class="settings-feedback" id="settingsFeedback"></div>
+    </section>
+  </div>
+  <script src="/app.js"></script>
+</body>
+</html>
