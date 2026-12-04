@@ -35,7 +35,7 @@
           <div class="hero-orb"><div class="orb-core">✦</div><span class="orb-ring ring-a"></span><span class="orb-ring ring-b"></span></div>
           <div class="eyebrow"><span></span> MEET YOUR AI ASSISTANT</div>
           <h1>Ide hebat dimulai<br>dari <em>satu percakapan.</em></h1>
-          <p>Halo! Aku Rafz AI. Tanyakan apa saja, eksplorasi ide, atau mulai sesuatu yang baru.</p>
+          <p>Ruang kerja cerdas untuk ide, eksplorasi, dan kreasi. Mulai percakapan atau lampirkan foto dan video.</p>
           <div class="suggestions">
             <button class="suggestion" data-prompt="Bantu saya membuat rencana belajar yang efektif."><span>◈</span><b>Buat rencana belajar</b><small>Atur target dan jadwal</small><i>↗</i></button>
             <button class="suggestion" data-prompt="Berikan 5 ide project website yang menarik untuk pemula."><span>⌘</span><b>Ide project kreatif</b><small>Mulai proyek baru</small><i>↗</i></button>
@@ -47,8 +47,10 @@
 
       <div class="composer-wrap">
         <form class="composer glass" id="chatForm">
-          <textarea id="prompt" rows="1" placeholder="Kirim pesan ke Rafz AI..." autocomplete="off"></textarea>
-          <div class="composer-footer"><span class="hint">Rafz AI dapat membuat kesalahan. Periksa informasi penting.</span><button class="send-btn" id="sendBtn" type="submit" aria-label="Kirim">↑</button></div>
+          <div class="attachment-tray" id="attachmentTray" hidden></div>
+          <textarea id="prompt" rows="1" placeholder="Tulis pesan atau lampirkan foto/video..." autocomplete="off"></textarea>
+          <input id="fileInput" type="file" accept="image/*,video/*" multiple hidden>
+          <div class="composer-footer"><div class="composer-actions"><button class="attach-btn" id="attachBtn" type="button" aria-label="Lampirkan foto atau video" title="Lampirkan foto atau video">＋</button><span class="hint">Foto dapat dianalisis AI · Video dapat dilampirkan</span></div><span class="hint">Foto maks. 7 MB · Video maks. 25 MB</span><button class="send-btn" id="sendBtn" type="submit" aria-label="Kirim">↑</button></div>
         </form>
         <div class="powered">POWERED BY YOUR API KEY <span>•</span> RAFZ AI</div>
       </div>
